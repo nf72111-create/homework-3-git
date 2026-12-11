@@ -143,3 +143,78 @@ margin: 0 auto 80px;
 
 
 
+.cards-container {
+width: 75%;
+max-width: 900px;
+margin: 70px auto 90px;
+display: grid !important;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 70px 50px;
+}
+
+
+.card {
+width: 100%;
+min-width: 0;
+display: block;
+background: white;
+border: none;
+border-radius: 0;
+box-shadow: none;
+}
+
+
+.card img {
+width: 100%;
+aspect-ratio: 3 / 2;
+height: auto;
+object-fit: cover;
+display: block;
+margin-bottom: 20px;
+}
+
+
+.card .category {
+font-size: 11px;
+color: #b4ad9e;
+margin-bottom: 15px;
+}
+
+
+.card h2 {
+font-family: Georgia, serif;
+font-size: 22px;
+font-weight: normal;
+color: #626262;
+margin-bottom: 18px;
+}
+
+.card .description {
+font-size: 12px;
+line-height: 1.7;
+color: #626262;
+}
+
+
+
+@media (max-width: 768px) {
+.cards-container {
+width: 85%;
+gap: 45px 25px;
+}
+
+.card h2 {
+    font-size: 18px;
+}
+}
+
+
+
+@media (max-width: 480px) {
+.cards-container {
+grid-template-columns: 1fr;
+width: 85%;
+}
+
+}
+
